@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "Amazon",
+    "experience": "3-4 years",
+    "salary": "10LPA - 12LPA"
+  },
+  {
+    "id": 2,
+    "title": "Backend Engineer",
+    "company": "Telegram",
+    "experience": "3-5 years",
+    "salary": "50LPA - 65LPA"
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Designer",
+    "company": "Adobe",
+    "experience": "1-3 years",
+    "salary": "8LPA - 12LPA"
+  },
+  {
+    "id": 4,
+    "title": "Data Analyst",
+    "company": "Google",
+    "experience": "4-5 years",
+    "salary": "20LPA - 25LPA"
+  },
+  {
+    "id": 5,
+    "title": "Blockchain Developer",
+    "company": "Telegram",
+    "experience": "2-3 years",
+    "salary": "45LPA - 60LPA"
+  },
+  {
+    "id": 6,
+    "title": "DevOps Engineer",
+    "company": "Walmart",
+    "experience": "3-5 years",
+    "salary": "25LPA - 30LPA"
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Developer",
+    "company": "Paytm",
+    "experience": "2-4 years",
+    "salary": "10LPA - 15LPA"
+  },
+  {
+    "id": 8,
+    "title": "Cybersecurity Specialist",
+    "company": "Cisco",
+    "experience": "4-6 years",
+    "salary": "30LPA - 40LPA"
+  }
+]
